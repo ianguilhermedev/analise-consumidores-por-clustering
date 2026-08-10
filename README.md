@@ -1,6 +1,6 @@
 # Análise de Consumidores — Clustering (RFM)
 
-Projeto pessoal de análise exploratória e segmentação de clientes usando o modelo **RFM (Recency, Frequency, Monetary Value)**, com base no dataset público [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) (UCI Machine Learning Repository).
+Projeto pessoal de análise exploratória e segmentação de clientes usando o modelo **RFM (Recency, Frequency, Monetary Value)**, com base no dataset público [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
 
 ## Objetivo
 
@@ -11,20 +11,12 @@ Explorar e limpar uma base de transações de e-commerce, construir as features 
 ```
 .
 ├── data/
-│   └── online_retail_II.xlsx   # dataset bruto (UCI)
+│   └── online_retail_II.xlsx
 ├── notebooks/
-│   └── data-exploration.ipynb  # exploração, limpeza e feature engineering (RFM)
-├── main.py
+│   └── data-exploration.ipynb
 ├── pyproject.toml
 └── uv.lock
 ```
-
-## Etapas do notebook
-
-1. **Exploração dos dados** — entendimento das colunas e padrões do dataset.
-2. **Limpeza dos dados** — padronização de `Invoice` e `StockCode`, remoção de cancelamentos, quantidades/preços inválidos e clientes sem `Customer ID`.
-3. **Feature Engineering** — criação de `TotalPrice` e construção do dataset agregado por cliente com as métricas de **Recency**, **Frequency** e **Monetary Value**.
-4. **Detecção de outliers** e preparação para clustering.
 
 ## Como rodar
 
@@ -35,6 +27,12 @@ uv sync
 uv run jupyter notebook notebooks/data-exploration.ipynb
 ```
 
-## Status
+---
 
-🚧 Em desenvolvimento — próximos passos incluem a aplicação dos algoritmos de clustering sobre as features RFM.
+O projeto ainda está sendo finalizado e as futuras melhorias serão:
+
+- Refatorar a estrutura do projeto 
+    - Modularizar
+    - Melhorar distribuição dos notebooks
+    - Melhorar visualização final dos dados 
+- Aprimorar conclusão técnica e storytelling 
